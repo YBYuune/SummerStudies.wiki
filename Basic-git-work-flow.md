@@ -33,6 +33,6 @@ Configure git so that your commits will have a name attached to them
     git config --global user.name "Sam Smith"
     git config --global user.email sam@example.com
 
-Then you'll want to navigate to the folder you want to make your local git repo. You can either do this in Windows Explorer or through the CLI. If using Windows Explorer, Shift+RightClick and select 
+Then you'll want to navigate to the folder you want to make your local git repo. You can either do this in Windows Explorer or through the CLI. If using Windows Explorer, navigate to the folder where you want to store the git repo, and copy the folder path. Then open up command prompt, and type in `cd ` and then paste
 
 
