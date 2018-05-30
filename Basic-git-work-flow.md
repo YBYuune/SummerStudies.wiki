@@ -48,6 +48,22 @@ You can discard all the uncommitted changes in one file, a range of files, or di
 
 *The changes you discarded are saved in a file in the Recycle Bin and you can recover them until it is emptied.*
 
+## Reverting a commit
+You can revert a commit to undo the last saved work on your branch.
+When you revert to a previous commit, the revert is also a commit. The original commit also remains in the repository's history.
+
+*When you revert multiple commits, it's best to revert in order from newest to oldest. If you erevert commits in a different order, you may see merge conflicts.*
+
+1. Click **History** \
+![Viewing History](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/15HistoryTab.png)
+
+2. In the commit history list, click the commit you'd like to revert. \
+![Selecting commit to revert to](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/16CommitHistory.png)
+
+3. Right-click the commit and click **Revert This Commit** \
+![Reverting to the commit](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/17CommitRevert.png)
+
+
 ## Creating a branch for your work
 *The first new branch you create will be based on the default banch, which is usually `master`. If you have more than one branch, you will be given a choice to base the new branch on the currently checked out branch or the default branch. Branches hold all changes made. This means that if you make changes to code while in a branch, and then you checkout to master, those changes will be reverted and you will see the current state of master branch (including any changes you made to master specifically).*
 
@@ -76,6 +92,8 @@ You can view and make commits to any of your repository's branches.
 ![Create Branch](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/11ClickBranch.png)
 
 
+Some information was adopted from this link: \
+https://help.github.com/desktop/guides/contributing-to-projects/
 
 
 # Using Command Line Interface (CLI)
