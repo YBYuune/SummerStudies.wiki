@@ -1,5 +1,19 @@
 # Using GitHub Desktop
-## Initial setup
+
+### Contents
+#### GitHub Desktop
+1. [[Initial Setup|Basic-git-work-flow#initial-setup]]
+2. [[Tracking and Committing|Basic-git-work-flow#tracking-and-committing]]
+3. [[Discarding Changes|Basic-git-work-flow#discarding-changes]]
+4. [[Reverting a Commit|Basic-git-work-flow#reverting-a-commit]]
+5. [[Creating a Branch for your work|Basic-git-work-flow#creating-a-branch-for-your-work]]
+6. [[Switching between Branches|Basic-git-work-flow#switching-between-branches]]
+
+#### Command Line Interface (CLI)
+1. [[Initial Setup|Basic-git-work-flow#initial-setup-1]]
+
+***
+## Initial Setup
 Install GitHub Desktop: https://desktop.github.com/
 
 Then login. After logging in, you'll want to set up your name and email address. This is so that people know who made what commits.
@@ -16,6 +30,7 @@ Click which repo you want to clone to your computer and choose a **Local path** 
 
 *Cloning a repository refers to copying a repo to a specific file location. This creates a link to the repository, that allows you to add and save changes.*
 
+***
 ## Tracking and Committing
 *Similar to saving a file, a commit is a change to one or more files in your branch. Git assigns each commit a unique ID, called a SHA or hash, that tracks:*
 * *The specific changes*
@@ -33,8 +48,8 @@ A commit in git is like bundling a package. You put all the changes you want to 
 Unlike SVN, git is not constantly synced with remote repos. This means that you can locally make a bunch of commits, and then update the remote repo all at once. This is called `pushing`. You'll be able to see all the local commits that have yet to be pushed in the bottom left corner of the client. \
 ![Pushing commits](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/4Pushing.png)
 
-
-## Discarding changes
+***
+## Discarding Changes
 You can discard all the uncommitted changes in one file, a range of files, or discard all changes in all files since the last commit.
 
 1. In the list of changed files, select the files where you want to discard the changes since the last commit. To select multiple files, click `shift` and click on the range of files you want to discard changes from. \
@@ -48,7 +63,8 @@ You can discard all the uncommitted changes in one file, a range of files, or di
 
 *The changes you discarded are saved in a file in the Recycle Bin and you can recover them until it is emptied.*
 
-## Reverting a commit
+***
+## Reverting a Commit
 You can revert a commit to undo the last saved work on your branch.
 When you revert to a previous commit, the revert is also a commit. The original commit also remains in the repository's history.
 
@@ -63,8 +79,8 @@ When you revert to a previous commit, the revert is also a commit. The original 
 3. Right-click the commit and click **Revert This Commit** \
 ![Reverting to the commit](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/17CommitRevert.png)
 
-
-## Creating a branch for your work
+***
+## Creating a Branch for your work
 *The first new branch you create will be based on the default banch, which is usually `master`. If you have more than one branch, you will be given a choice to base the new branch on the currently checked out branch or the default branch. Branches hold all changes made. This means that if you make changes to code while in a branch, and then you checkout to master, those changes will be reverted and you will see the current state of master branch (including any changes you made to master specifically).*
 
 1. If you want to experiment and add changes, you should create a branch. At the top of GitHub Desktop, switch to the branch you want to base the new branch on by clicking the **Current Branch** button and choosing it from the list. \
@@ -82,7 +98,8 @@ When you revert to a previous commit, the revert is also a commit. The original 
 5. Click **Create Branch**. \
 ![Create Branch](https://github.com/YBYuune/SummerStudies/wiki/images/workflow/9CreateBranchSubmit.png)
 
-## Switching between branches
+***
+## Switching between Branches
 You can view and make commits to any of your repository's branches.
 
 1. At the top of the app, click **Current Branch**. \
@@ -95,6 +112,7 @@ You can view and make commits to any of your repository's branches.
 Some information was adopted from this link: \
 https://help.github.com/desktop/guides/contributing-to-projects/
 
+***
 
 # Using Command Line Interface (CLI)
 ## Initial setup
