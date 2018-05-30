@@ -2,15 +2,15 @@
 
 ### Contents
 #### GitHub Desktop
-1. [[Initial Setup|Basic-git-work-flow#initial-setup]]
-2. [[Tracking and Committing|Basic-git-work-flow#tracking-and-committing]]
-3. [[Discarding Changes|Basic-git-work-flow#discarding-changes]]
-4. [[Reverting a Commit|Basic-git-work-flow#reverting-a-commit]]
-5. [[Creating a Branch for your work|Basic-git-work-flow#creating-a-branch-for-your-work]]
-6. [[Switching between Branches|Basic-git-work-flow#switching-between-branches]]
+1. [[Initial Setup|Basic-Git-Workflow#initial-setup]]
+2. [[Tracking and Committing|Basic-Git-Workflow#tracking-and-committing]]
+3. [[Discarding Changes|Basic-Git-Workflow#discarding-changes]]
+4. [[Reverting a Commit|Basic-Git-Workflow#reverting-a-commit]]
+5. [[Creating a Branch for your work|Basic-Git-Workflow#creating-a-branch-for-your-work]]
+6. [[Switching between Branches|Basic-Git-Workflow#switching-between-branches]]
 
 #### Command Line Interface (CLI)
-1. [[Initial Setup|Basic-git-work-flow#initial-setup-1]]
+1. [[Initial Setup|Basic-Git-Workflow#initial-setup-1]]
 
 ***
 ## Initial Setup
